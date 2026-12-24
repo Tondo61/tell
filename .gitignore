@@ -1,0 +1,21 @@
+# Sky's The Limit 2026 hackathon data: licensed, must never be committed
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+# Everything built from the data (extracts, caches, reports)
+derived/
+# Results of any kind: kept on this machine only, see docs/METHOD.md
+docs/*-results.md
+CLAUDE.local.md
+node_modules/
+
+# Video scenes: they show results and player names
+video/
+# Text for the submission form: it shows results too
+submission/
+# Working notes and tool settings of the author
+CLAUDE.md
+.claude/

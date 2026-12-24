@@ -1,0 +1,20 @@
+{
+  "name": "tell",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Shows where VALORANT players tend to place defensive utility, and whether the habit held up in later games.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "judge": "node src/judge.mjs",
+    "start": "node src/serve.mjs",
+    "hosted": "node src/build-hosted.mjs",
+    "build": "node src/build-all.mjs",
+    "test": "node --test",
+    "extract": "node src/extract.mjs",
+    "validate": "node src/validate.mjs"
+  }
+}

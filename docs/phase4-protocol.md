@@ -47,3 +47,7 @@ The "three usual squares" result is repeated with the four grids and reported.
 ## What the page will show
 
 Whatever the result, tested habits will be shown by distance: rounds within 5 m of the center, for the player and for others, with the 7.5 m numbers beside them. This removes the edge of a square from the main number.
+
+## Correction, after the results
+
+The two team IDs were joined for the first run. The data's README says they are two different teams with one name, so they were separated and everything was run again. No habit changed level and the sentence at the top of the page still meets the rule above. Nothing else in this protocol changed.
